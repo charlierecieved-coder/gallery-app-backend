@@ -1,0 +1,26 @@
+{
+    "name": "gallery-app-backend",
+    "version": "1.0.0",
+    "description": "Backend server for React gallery app",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "nodemon server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.1",
+        "express": "^4.18.2",
+        "nodemailer": "^6.9.7"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    },
+    "keywords": [
+        "express",
+        "gallery",
+        "authentication"
+    ],
+    "author": "",
+    "license": "ISC"
+}
